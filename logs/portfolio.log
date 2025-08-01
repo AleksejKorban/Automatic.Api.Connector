@@ -1,0 +1,229 @@
+2025-07-31T11:45:38.438+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 22196 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:45:38.439+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:45:38.472+03:00  INFO 22196 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T11:45:38.472+03:00  INFO 22196 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T11:45:39.086+03:00  INFO 22196 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:45:39.098+03:00  INFO 22196 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:45:39.098+03:00  INFO 22196 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:45:39.125+03:00  INFO 22196 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:45:39.126+03:00  INFO 22196 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 653 ms
+2025-07-31T11:45:40.106+03:00  INFO 22196 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T11:45:40.119+03:00  INFO 22196 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T11:45:40.125+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 2.203 seconds (process running for 2.609)
+2025-07-31T11:48:10.301+03:00  INFO 22196 --- [http-nio-8080-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-31T11:48:10.302+03:00  INFO 22196 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-31T11:48:10.302+03:00  INFO 22196 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-07-31T11:48:10.319+03:00  WARN 22196 --- [http-nio-8080-exec-5] o.s.web.servlet.PageNotFound             : No mapping for GET /api/
+2025-07-31T11:48:10.346+03:00  WARN 22196 --- [http-nio-8080-exec-5] o.s.web.servlet.PageNotFound             : No endpoint GET /api/.
+2025-07-31T11:49:23.337+03:00  INFO 22196 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 5 class path changes (0 additions, 4 deletions, 1 modification)
+2025-07-31T11:49:23.340+03:00  INFO 22196 --- [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T11:49:23.359+03:00  INFO 22196 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T11:49:23.438+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 22196 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:49:23.439+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:49:23.589+03:00  INFO 22196 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:49:23.590+03:00  INFO 22196 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:49:23.591+03:00  INFO 22196 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:49:23.600+03:00  INFO 22196 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:49:23.600+03:00  INFO 22196 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 159 ms
+2025-07-31T11:49:23.654+03:00  INFO 22196 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T11:49:23.659+03:00  INFO 22196 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T11:49:23.661+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 0.253 seconds (process running for 226.145)
+2025-07-31T11:49:23.663+03:00  INFO 22196 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-31T11:49:24.940+03:00  INFO 3508 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 3508 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:49:24.941+03:00  INFO 3508 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:49:24.969+03:00  INFO 3508 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T11:49:24.969+03:00  INFO 3508 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T11:49:25.078+03:00  INFO 22196 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (4 additions, 0 deletions, 0 modifications)
+2025-07-31T11:49:25.079+03:00  INFO 22196 --- [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T11:49:25.094+03:00  INFO 22196 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T11:49:25.154+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 22196 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:49:25.154+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:49:25.250+03:00  INFO 22196 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:49:25.251+03:00  INFO 22196 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:49:25.251+03:00  INFO 22196 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:49:25.259+03:00  INFO 22196 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:49:25.259+03:00  INFO 22196 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 103 ms
+2025-07-31T11:49:25.501+03:00  INFO 3508 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:49:25.510+03:00  INFO 3508 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:49:25.511+03:00  INFO 3508 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:49:25.536+03:00  INFO 3508 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:49:25.537+03:00  INFO 3508 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 568 ms
+2025-07-31T11:49:25.617+03:00  INFO 22196 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T11:49:25.623+03:00  INFO 22196 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T11:49:25.626+03:00  INFO 22196 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 0.489 seconds (process running for 228.11)
+2025-07-31T11:49:25.627+03:00  INFO 22196 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-31T11:49:26.350+03:00  WARN 3508 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-31T11:49:26.364+03:00  WARN 3508 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-07-31T11:49:26.374+03:00  INFO 3508 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-07-31T11:49:26.387+03:00 ERROR 3508 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-07-31T11:49:33.474+03:00  INFO 2464 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 2464 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:49:33.476+03:00  INFO 2464 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:49:33.508+03:00  INFO 2464 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T11:49:33.508+03:00  INFO 2464 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T11:49:34.090+03:00  INFO 2464 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:49:34.099+03:00  INFO 2464 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:49:34.099+03:00  INFO 2464 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:49:34.122+03:00  INFO 2464 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:49:34.122+03:00  INFO 2464 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 613 ms
+2025-07-31T11:49:34.907+03:00  WARN 2464 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-31T11:49:34.922+03:00  WARN 2464 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-07-31T11:49:34.935+03:00  INFO 2464 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-07-31T11:49:34.951+03:00 ERROR 2464 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-07-31T11:53:32.102+03:00  INFO 21584 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 21584 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:53:32.103+03:00  INFO 21584 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:53:32.133+03:00  INFO 21584 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T11:53:32.133+03:00  INFO 21584 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T11:53:32.651+03:00  INFO 21584 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:53:32.661+03:00  INFO 21584 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:53:32.661+03:00  INFO 21584 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:53:32.685+03:00  INFO 21584 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:53:32.686+03:00  INFO 21584 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 552 ms
+2025-07-31T11:53:33.725+03:00  INFO 21584 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T11:53:33.740+03:00  INFO 21584 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T11:53:33.745+03:00  INFO 21584 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 1.964 seconds (process running for 2.205)
+2025-07-31T11:54:51.999+03:00  INFO 21584 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-31T11:54:51.999+03:00  INFO 21584 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-31T11:54:52.000+03:00  INFO 21584 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-07-31T11:54:52.011+03:00  WARN 21584 --- [http-nio-8080-exec-1] o.s.web.servlet.PageNotFound             : No mapping for GET /api/
+2025-07-31T11:54:52.016+03:00  WARN 21584 --- [http-nio-8080-exec-1] o.s.web.servlet.PageNotFound             : No endpoint GET /api/.
+2025-07-31T11:54:57.653+03:00  INFO 21584 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T11:54:57.668+03:00  INFO 21584 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T11:56:06.324+03:00  INFO 2628 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 2628 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T11:56:06.326+03:00  INFO 2628 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T11:56:06.358+03:00  INFO 2628 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T11:56:06.358+03:00  INFO 2628 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T11:56:06.874+03:00  INFO 2628 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T11:56:06.884+03:00  INFO 2628 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T11:56:06.885+03:00  INFO 2628 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T11:56:06.907+03:00  INFO 2628 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T11:56:06.908+03:00  INFO 2628 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 550 ms
+2025-07-31T11:56:07.722+03:00  INFO 2628 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T11:56:07.737+03:00  INFO 2628 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T11:56:07.742+03:00  INFO 2628 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 1.743 seconds (process running for 1.991)
+2025-07-31T11:56:46.118+03:00  INFO 2628 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-31T11:56:46.118+03:00  INFO 2628 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-31T11:56:46.119+03:00  INFO 2628 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-07-31T11:56:46.131+03:00  WARN 2628 --- [http-nio-8080-exec-2] o.s.web.servlet.PageNotFound             : No mapping for GET /api/
+2025-07-31T11:56:46.136+03:00  WARN 2628 --- [http-nio-8080-exec-2] o.s.web.servlet.PageNotFound             : No endpoint GET /api/.
+2025-07-31T11:58:38.782+03:00  INFO 2628 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T11:58:38.796+03:00  INFO 2628 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T12:02:32.828+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 8088 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T12:02:32.830+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T12:02:32.861+03:00  INFO 8088 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T12:02:32.861+03:00  INFO 8088 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T12:02:33.559+03:00  INFO 8088 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T12:02:33.571+03:00  INFO 8088 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T12:02:33.571+03:00  INFO 8088 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T12:02:33.607+03:00  INFO 8088 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T12:02:33.608+03:00  INFO 8088 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 747 ms
+2025-07-31T12:02:34.038+03:00  INFO 22016 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 22016 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T12:02:34.040+03:00  INFO 22016 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T12:02:34.073+03:00  INFO 22016 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T12:02:34.073+03:00  INFO 22016 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T12:02:34.595+03:00  INFO 22016 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T12:02:34.605+03:00  INFO 22016 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T12:02:34.605+03:00  INFO 22016 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T12:02:34.631+03:00  INFO 22016 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T12:02:34.631+03:00  INFO 22016 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 558 ms
+2025-07-31T12:02:34.745+03:00  INFO 8088 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T12:02:34.765+03:00  INFO 8088 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T12:02:34.770+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 2.304 seconds (process running for 2.785)
+2025-07-31T12:02:35.475+03:00  WARN 22016 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-31T12:02:35.489+03:00  WARN 22016 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-07-31T12:02:35.500+03:00  INFO 22016 --- [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-07-31T12:02:35.517+03:00 ERROR 22016 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-07-31T12:02:42.266+03:00  INFO 8088 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 5 class path changes (0 additions, 4 deletions, 1 modification)
+2025-07-31T12:02:42.269+03:00  INFO 8088 --- [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T12:02:42.287+03:00  INFO 8088 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T12:02:42.341+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 8088 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T12:02:42.341+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T12:02:42.484+03:00  INFO 8088 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T12:02:42.485+03:00  INFO 8088 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T12:02:42.485+03:00  INFO 8088 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T12:02:42.495+03:00  INFO 8088 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T12:02:42.495+03:00  INFO 8088 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 151 ms
+2025-07-31T12:02:42.816+03:00  INFO 8088 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T12:02:42.821+03:00  INFO 8088 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T12:02:42.823+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 0.506 seconds (process running for 10.839)
+2025-07-31T12:02:42.824+03:00  INFO 8088 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-31T12:02:44.238+03:00  INFO 8088 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (4 additions, 0 deletions, 0 modifications)
+2025-07-31T12:02:44.240+03:00  INFO 8088 --- [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T12:02:44.256+03:00  INFO 8088 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T12:02:44.306+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 8088 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T12:02:44.306+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T12:02:44.399+03:00  INFO 8088 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T12:02:44.400+03:00  INFO 8088 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T12:02:44.401+03:00  INFO 8088 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T12:02:44.410+03:00  INFO 8088 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T12:02:44.410+03:00  INFO 8088 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 102 ms
+2025-07-31T12:02:44.668+03:00  INFO 8088 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T12:02:44.673+03:00  INFO 8088 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T12:02:44.675+03:00  INFO 8088 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 0.383 seconds (process running for 12.69)
+2025-07-31T12:02:44.676+03:00  INFO 8088 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-31T12:03:26.954+03:00  INFO 8088 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T12:03:26.966+03:00  INFO 8088 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-31T12:05:14.961+03:00  INFO 21552 --- [restartedMain] com.aleksej.aap.Application              : Starting Application using Java 22.0.2 with PID 21552 (C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector\target\classes started by Олексий in C:\Users\Олексий\OneDrive\Рабочий стол\MappingServlets\Automatic.Api.Connector)
+2025-07-31T12:05:14.963+03:00  INFO 21552 --- [restartedMain] com.aleksej.aap.Application              : No active profile set, falling back to 1 default profile: "default"
+2025-07-31T12:05:14.993+03:00  INFO 21552 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-31T12:05:14.994+03:00  INFO 21552 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-31T12:05:15.509+03:00  INFO 21552 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-07-31T12:05:15.520+03:00  INFO 21552 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-31T12:05:15.520+03:00  INFO 21552 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-07-31T12:05:15.544+03:00  INFO 21552 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2025-07-31T12:05:15.544+03:00  INFO 21552 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 549 ms
+2025-07-31T12:05:16.367+03:00  INFO 21552 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-07-31T12:05:16.381+03:00  INFO 21552 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/api'
+2025-07-31T12:05:16.386+03:00  INFO 21552 --- [restartedMain] com.aleksej.aap.Application              : Started Application in 1.751 seconds (process running for 2.002)
+2025-07-31T12:07:56.695+03:00  INFO 21552 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-31T12:07:56.696+03:00  INFO 21552 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-31T12:07:56.697+03:00  INFO 21552 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-07-31T12:07:56.708+03:00  WARN 21552 --- [http-nio-8080-exec-2] o.s.web.servlet.PageNotFound             : No mapping for GET /api/
+2025-07-31T12:07:56.714+03:00  WARN 21552 --- [http-nio-8080-exec-2] o.s.web.servlet.PageNotFound             : No endpoint GET /api/.
+2025-07-31T20:09:35.017+03:00  INFO 21552 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 3 class path changes (0 additions, 2 deletions, 1 modification)
+2025-07-31T20:09:35.036+03:00  INFO 21552 --- [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-31T20:09:35.059+03:00  INFO 21552 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
